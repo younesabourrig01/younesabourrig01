@@ -9,7 +9,7 @@
   
 ## Technologies I Use
 <p>
-<img src="https://skillicons.dev/icons?i=typescript,express,react,laravel,mysql,mongodb,docker,astro,electron" />
+<img src="https://skillicons.dev/icons?i=typescript,express,react,laravel,mysql,mongodb,docker,astro,electron,py" />
 </p>
 
 ## Technologies I Interested to learn
